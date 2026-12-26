@@ -45,3 +45,6 @@ benchmarks/
 
 uv.lock
 
+
+# written by benchmark/score.py
+result.json
