@@ -3,7 +3,7 @@
     python benchmark/score.py practice     # half of the pages, to work with
     python benchmark/score.py final        # the other half, from other websites
 
-The pages and their authors are trafilatura's own annotated corpus (tests/evaldata.json). A page counts when every
+The pages and their authors are from trafilatura's own annotated corpus, tests/evaldata.json upstream. A page counts when every
 author is right, compared as tests/eval_gate.py does it. No website is in both halves.
 
 Writes result.json: for each page the score (1 when the author is right), and what must not get worse.
